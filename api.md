@@ -27,12 +27,12 @@ heading_level: 3
 
 ## Utilities
 
-::: osm_merge.utilities.MVUM
+::: osm_merge.utilities.mvum.MVUM
 options:
 show_source: false
 heading_level: 3
 
-::: osm_merge.utilities.USGS
+::: osm_merge.utilities.usgs.USGS
 options:
 show_source: false
 heading_level: 3
